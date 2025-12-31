@@ -1,0 +1,14 @@
+﻿using MediatR;
+using Sıralı6.Application.Features.Mediator.Results.BlogResult;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Sıralı6.Application.Features.Mediator.Queries.BlogQuery
+{
+    public class GetBlogQuery : IRequest <List<GetBlogQueryResult>>
+    {
+    }
+}

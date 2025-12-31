@@ -1,0 +1,30 @@
+﻿@model List<ResultBlogDto>
+
+<div id="main">
+    <section class="posts">
+
+        @foreach (var item in Model)
+        {
+            <article>
+                <header>
+                    <h3>
+                        <a href="#">@item.Title</a>
+                    </h3>
+                </header>
+                <a href="#" class="image fit"><img src="@item.CoverImageUrl" alt="" /></a>
+
+                <p>
+                    @(item.Description.Length > 150
+                                    ? item.Description.Substring(0, 150) + "..."
+                                    : item.Description)
+            </p>
+
+                <ul class="actions special">
+                    <li><a href="/Blog/BlogDetail/@item.BlogID" class="button">Blogu Oku</a></li>
+                </ul>
+            </article>
+                }
+
+    </section>
+</div>
+

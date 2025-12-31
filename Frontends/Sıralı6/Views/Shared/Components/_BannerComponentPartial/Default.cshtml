@@ -1,0 +1,7 @@
+﻿@model List<ResultBannerDto>
+<div id="intro" style="background-image: url('/assets/images/bg.jpg');">
+    @foreach (var item in Model)
+    {
+        <p>@item.Description</p>
+    }
+</div>

@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Sıralı6.Dto.AboutDtos
+{
+    public class CreateAboutDto
+    {
+        public string Description { get; set; }
+        public string Title { get; set; }
+    }
+}

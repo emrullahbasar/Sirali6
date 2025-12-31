@@ -1,0 +1,28 @@
+﻿@model List<ResultLast3Blogs>
+<div id="main">
+    <article class="post featured">
+        <section class="posts">
+            <article>
+                @foreach (var item in Model)
+                {
+                    <h3>Son Eklenen Blog</h3>
+                    <header class="major">
+                        <span class="date">@item.createdTime</span>
+                        <h2>
+                            <a href="#">@item.title</a>
+                        </h2>
+                    </header>
+                    <a href="#" class="image fit"><img src="@item.coverImageUrl" alt="" /></a>
+                    <p>
+                        @(item.description.Length > 150
+                                            ? item.description.Substring(0, 150) + "..."
+                                            : item.description)
+                </p>
+                    <ul class="actions special">
+                        <li><a href="/Blog/BlogDetail/@item.blogID" class="button">Blogu Oku</a></li>
+                    </ul>
+                }
+            </article>
+        </section>
+    </article>
+</div>

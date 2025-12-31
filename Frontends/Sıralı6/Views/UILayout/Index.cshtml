@@ -1,0 +1,63 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Sıralı6</title>
+
+    <!-- Head component -->
+    @await Component.InvokeAsync("_HeadUILayoutComponentPartial")
+
+    <!-- Ana CSS -->
+    <link rel="stylesheet" href="~/assets/css/main.css" />
+    <link rel="stylesheet" href="~/assets/css/fontawesome.css" />
+</head>
+<body class="is-preload">
+
+    <div id="wrapper" class="fade-in">
+        <!-- Masthead / Header -->
+        @await Component.InvokeAsync("_BannerComponentPartial")
+
+        <!-- Sosyal Medya -->
+        @await Component.InvokeAsync("_SecondHeaderComponentPartial")
+
+        <!-- Navbar -->
+        @await Component.InvokeAsync("_NavBarUILayoutComponentPartial")
+
+        <!-- Ana içerik -->
+        @RenderBody()
+        <!-- Footer -->
+        @await Component.InvokeAsync("_FooterComponentPartial")
+        
+    </div>
+
+    <!-- JS Dosyaları -->
+    <script src="~/assets/js/jquery.min.js"></script>
+    <script src="~/assets/js/jquery.scrollex.min.js"></script>
+    <script src="~/assets/js/jquery.scrolly.min.js"></script>
+    <script src="~/assets/js/browser.min.js"></script>
+    <script src="~/assets/js/breakpoints.min.js"></script>
+    <script src="~/assets/js/util.js"></script>
+    <script src="~/assets/js/main.js"></script>
+
+</body>
+</html>
+
+
+
+@* 		<footer>
+			<div class="pagination">
+				<!--<a href="#" class="previous">Prev</a>-->
+				<a href="#" class="page active">1</a>
+				<a href="#" class="page">2</a>
+				<a href="#" class="page">3</a>
+				<span class="extra">&hellip;</span>
+				<a href="#" class="page">8</a>
+				<a href="#" class="page">9</a>
+				<a href="#" class="page">10</a>
+				<a href="#" class="next">Next</a>
+			</div>
+		</footer> *@

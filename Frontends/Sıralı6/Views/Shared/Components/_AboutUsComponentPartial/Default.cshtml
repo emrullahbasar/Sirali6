@@ -1,0 +1,14 @@
+﻿@model List<ResultAboutDto>
+<div id="main">
+    <section class="post">
+        @foreach (var item in Model)
+        {
+            <header class="major">
+                <span class="date"></span>
+                <h1>@item.title</h1>
+                <p>@item.description</p>
+            </header>
+            <div class="image main"><img src="@item.imageUrl" alt="" /></div>
+        }
+    </section>
+</div>

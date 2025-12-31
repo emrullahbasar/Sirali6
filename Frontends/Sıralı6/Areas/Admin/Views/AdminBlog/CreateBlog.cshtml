@@ -1,0 +1,36 @@
+﻿@model CreateBlogDto
+@{
+    ViewData["Title"] = "CreateBlog";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="main-content">
+    <div class="page-content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="card-body">
+                        <h4 class="card-title">Blog Girişi</h4>
+                        <p class="card-subtitle mb-4">
+                            Yeni bir blog ekleneceği zaman aşağıdaki bilgileri eksiksiz ve doğru şekilde girmeniz yeterlidir.Verilerin düzenli ve tutarlı olamsına dikkat ediniz.
+                        </p>
+                        <form method="post">
+                            <div class="form-group">
+                                <label for="exampleInputTitle">Başlık</label>
+                                <input type="text" class="form-control" id="exampleInputTitle" asp-for="Title" placeholder="Başlığı Giriniz">
+                            </div><div class="form-group">
+                                <label for="exampleInputCoverImageUrl">Fotoğraf(/images/X.X)</label>
+                                <input type="text" class="form-control" id="exampleInputCoverImageUrl" asp-for="CoverImageUrl" placeholder="Fotoğrafınızı (/images/X.X) şeklinde giriniz">
+                            </div><div class="form-group">
+                                <label for="exampleInputDescription">Blog Metni</label>
+                                <input type="text" class="form-control" id="exampleInputDescription" asp-for="Description" placeholder="Blogu Giriniz">
+                            </div>
+                            <button type="submit" class="btn btn-primary waves-effect waves-light">Blogu Kaydet</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,36 @@
+﻿@model UpdateBlogDto
+@{
+    ViewData["Title"] = "UpdateBlog";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+<div class="main-content">
+    <div class="page-content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="card-body">
+                        <h4 class="card-title">Blog Güncelleme</h4>
+                        <p class="card-subtitle mb-4">
+                            Blogda güncelleme veya düzeltme işlemi yapılacaksa aşağıdaki kutulardan dilediğiniz gibi yapabilirsiniz. Verilerin düzenli ve tutarlı olamsına dikkat ediniz.
+                        </p>
+                        <form method="post">
+                            <input type="hidden" asp-for="BlogID" />
+                            <div class="form-group">
+                                <label for="exampleInputTitle">Başlık</label>
+                                <input type="text" class="form-control" id="exampleInputTitle" asp-for="Title" placeholder="Başlığı Giriniz">
+                            </div><div class="form-group"></div>
+                                <label for="exampleInputCoverImageUrl">Fotoğraf</label>
+                                <input type="text" class="form-control" id="exampleInputCoverImageUrl" asp-for="CoverImageUrl" placeholder="Fotoğrafınızı (/images/X.X) şeklinde giriniz">                            
+                            <div class="form-group">
+                                <label for="exampleInputDescription">Blog Metni</label>
+                                <textarea rows="5" asp-for="Description" class="form-control" placeholder="Blogu Giriniz"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success waves-effect waves-light">Blogu Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

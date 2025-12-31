@@ -1,0 +1,26 @@
+﻿@model CreateContactDto
+
+<footer id="footer">
+    <section>
+        <form method="post">
+            <div class="fields">
+                <div class="field">
+                    <label for="name">ADINIZ</label>
+                    <input type="text" asp-for="Name" />
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="text" asp-for="Email" />
+                </div>
+                <div class="field">
+                    <label for="message">İLETMEK İSTEDİĞİNİZ MESAJINIZ</label>
+                    <textarea asp-for="Message" rows="3"></textarea>
+                </div>
+            </div>
+            <ul class="actions">
+                <li><input type="submit" value="GÖNDER" /></li>
+            </ul>
+
+        </form>
+    </section>
+</footer>

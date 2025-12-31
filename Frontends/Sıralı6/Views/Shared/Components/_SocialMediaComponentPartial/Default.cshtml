@@ -1,0 +1,10 @@
+﻿<ul class="icons d-flex gap-2 list-unstyled">
+    @foreach (var item in Model)
+    {
+        <li>
+            <a href="@item.SocialMediaUrl" class="@item.SocialMediaIconUrl">
+                <span class="label">x</span>
+            </a>
+        </li>
+    }
+</ul>
